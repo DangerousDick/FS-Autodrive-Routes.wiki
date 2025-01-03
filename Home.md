@@ -1,4 +1,4 @@
-# Autodrive_config.xml files for farming simulator 2022 maps
+# Autodrive_config.xml files for farming simulator maps
 
 I use the Autodrive for some of my games and have created routes for those maps. To save you the trouble of going through the very time consuming process of creating your own routes I have published mine here for you to use if you wish.# # 
 
@@ -10,4 +10,4 @@ I have created folders to hold the POIs (Points of Interest, e.g. fields and sel
 Some routes on maps with very narrow roads (such as "The Green Valley") will need traffic turned of to avoid vehicle collisions.
 Enjoy :-)
 
-If you want an easy way to manage your mod folders then check out my mod file manager. https://github.com/DangerousDick/FsModsManager/wiki
+If you want an easy way to manage your mod folders then check out my mod file manager. https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki
